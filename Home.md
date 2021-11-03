@@ -15,7 +15,8 @@ lapalmadao
 0xc2d6f110db507146433408401f3f34f07523367b
 
 ## Token ERC20 de la DAO / _DAO ERC20 Token_:
-LA PALMA DAO TOKEN (LPD) 0x3924da4fb1070612433f89b459b60e6f49b6bea6
+LA PALMA DAO TOKEN (LPD) 
+0x3924da4fb1070612433f89b459b60e6f49b6bea6
 
 ## Url corta / _Short url_:
 https://bit.ly/lapalmadao
