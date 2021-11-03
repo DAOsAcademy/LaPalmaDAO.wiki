@@ -1,4 +1,4 @@
-# Welcome to the LaPalmaDAO wiki!
+# Welcome to the La Palma DAO wiki!
 
 DAO para la gestión de ayudas directas a los damnificados por el volcán de La Palma / _DAO for the management of direct aid to the victims of the La Palma volcano_
 
