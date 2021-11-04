@@ -11,7 +11,7 @@ La ayuda llega directamente. / The helps comes directly.
 
 Gestión TRANSPARENTE / TRANSPARENT management
 
-Cualquier persona puede ver: / Anyone can see:
+**Cualquier persona puede ver: / Anyone can see:**
 
 1. Cuantos fondos tiene / How many funds do you have
 2. Cuantos fondos ha repartido / How many funds have you distributed
@@ -22,7 +22,7 @@ Cualquier persona puede ver: / Anyone can see:
 
 Sistema INCENSURABLE / INCENSURABLE system
 
-La DAO está basada en blockchain / DAO is blockchain-based
+**La DAO está basada en blockchain / DAO is blockchain-based**
 
 1. Nadie puede cambiar las reglas / No one can change the rules
 2. Nadie puede censurar la DAO, estará siempre activa y visible / Nobody can censor the DAO, it will always be active and visible
