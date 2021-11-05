@@ -29,7 +29,7 @@ La ayuda llega directamente. / The helps comes directly.
 3. Los fondos son inembargables de por vida / Funds are unattachable for life
 4. Total confianza por quienes envián y reciben ayudas / Total trust for those who send and receive aid
 
-## Economía DUAL
+## Economía DUAL / DUAL economy
 
 El uso de una DAO como sistema de ayuda, supone acceder a dos tipos de economía simultáneamente, la de las criptomonedas y la del token como moneda local si fuera necesario.
 
