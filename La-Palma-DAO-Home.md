@@ -21,3 +21,6 @@ LA PALMA DAO TOKEN (LPD) -
 ## Web Url corta / _Web Short url_:
 https://bit.ly/lapalmadao
 
+## Telegram
+https://t.me/lapalmadao
+
