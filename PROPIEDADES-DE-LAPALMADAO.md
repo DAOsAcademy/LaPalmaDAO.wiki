@@ -1,4 +1,4 @@
-Ayuda DIRECTA / DIRECT help
+## Ayuda DIRECTA / DIRECT help
 
 La ayuda llega directamente. / The helps comes directly.
 
@@ -9,7 +9,7 @@ La ayuda llega directamente. / The helps comes directly.
    without going through the DAO.
 3. Ayuda individual. / Individual help.
 
-Gestión TRANSPARENTE / TRANSPARENT management
+## Gestión TRANSPARENTE / TRANSPARENT management
 
 **Cualquier persona puede ver: / Anyone can see:**
 
@@ -20,7 +20,7 @@ Gestión TRANSPARENTE / TRANSPARENT management
 5. Cuantos tokens y poder de votación tiene cada miembro / How many tokens and voting power each member has
 6. Cuantos fondos ha recibido cada miembro / How many funds each member has received
 
-Sistema INCENSURABLE / INCENSURABLE system
+## Sistema INCENSURABLE / INCENSURABLE system
 
 **La DAO está basada en blockchain / DAO is blockchain-based**
 
@@ -28,3 +28,13 @@ Sistema INCENSURABLE / INCENSURABLE system
 2. Nadie puede censurar la DAO, estará siempre activa y visible / Nobody can censor the DAO, it will always be active and visible
 3. Los fondos son inembargables de por vida / Funds are unattachable for life
 4. Total confianza por quienes envián y reciben ayudas / Total trust for those who send and receive aid
+
+## Economía DUAL
+
+El uso de una DAO como sistema de ayuda, supone acceder a dos tipos de economía simultáneamente, la de las criptomonedas y la del token como moneda local si fuera necesario.
+
+Una DAO puede ayudar a recaudar fondos de una forma, rápida, transparente y segura.
+
+El Ether o MATIC es fácilmente convertible en euros, por lo que el sistema de ayudas mediante DAOs puede contribuir a dinamizar la economía.
+
+En caso de que las ayudas en Ether o Matic no llegaran con la suficiente fluidez, el propio token de la DAO, aceptado como sistema de pago, entre puede también contribuir a crear un sistema de comercio basado en economía local.
