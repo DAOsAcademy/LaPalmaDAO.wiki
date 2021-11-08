@@ -1,5 +1,7 @@
 ## Ayuda DIRECTA / DIRECT help
 
+### ¡Las ayudas económicas no están llegando a los afectados y las que van a llegar son escasas! La economía de la isla de La Palma puede tardar muchos años en recuperarse si no creamos un sistema de ayudas eficaz
+
 La ayuda llega directamente. / The helps comes directly.
 
 **Los fondos irán: / The funds will go:**
