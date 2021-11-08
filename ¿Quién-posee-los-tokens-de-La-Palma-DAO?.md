@@ -1,0 +1,3 @@
+* Los poseedores de tokens iniciales son promotores de la DAO
+* Poco a poco, se pasarán tokens a afectados por el volcán interesados en recibir este tipo de ayudas y en reactivar la economía de la isla
+* Cuando la mayoría de poseedores del token sean los afectados por el volcan, los tokens de los promotores quedarán diluidos y serán minoría, por lo que la gestión de la DAO quedará exclusivamente en manos de los afectados
