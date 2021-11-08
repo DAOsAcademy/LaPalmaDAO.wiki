@@ -40,3 +40,9 @@ Una DAO puede ayudar a recaudar fondos de una forma, rápida, transparente y seg
 El Ether o MATIC es fácilmente convertible en euros, por lo que el sistema de ayudas mediante DAOs puede contribuir a dinamizar la economía.
 
 En caso de que las ayudas en Ether o Matic no llegaran con la suficiente fluidez, el propio token de la DAO, aceptado como sistema de pago, entre puede también contribuir a crear un sistema de comercio basado en economía local.
+
+## Otros OBJETIVOS
+- Poner en marcha un sistema para ayudar de forma rápida y eficaz en caso de catástrofes naturales
+- Poner en marcha un sistema de ayudas para colectivos o comunidades de personas necesitadas
+- Dar a conocer la tecnología Blockchain y las DAOs
+
