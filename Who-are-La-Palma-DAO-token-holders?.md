@@ -1,3 +1,3 @@
 * Initial token holders are promoters of the DAO
 * Tokens will be passed on to those affected by the volcano interested in receiving this type of aid and in reactivating the island's economy
-* When the majority of token holders are those affected by the volcano, the promoters' tokens will be diluted and will be a minority, so the management of the DAO will remain exclusively in the hands of those affected.
+* When the majority of token holders are those affected by the volcano, the promoters' tokens will be diluted and will be a minority , so the management of the DAO will remain exclusively in the hands of those affected.
