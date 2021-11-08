@@ -5,3 +5,4 @@ La Palma DAO nace por iniciativa de un grupo de alumnos de un curso de Blockchai
 * Ruth
 * María Reyes
 * Susana
+* María Ángeles
