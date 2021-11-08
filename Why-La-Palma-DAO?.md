@@ -1,3 +1,5 @@
+### Financial aid is not reaching those affected and those that are going to arrive are scarce! The economy of the island of La Palma can take many years to recover if we do not create an effective aid system
+
 ## DIRECT help
 
 The helps comes directly.
