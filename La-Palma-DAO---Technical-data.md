@@ -17,6 +17,8 @@ lapalmadao
 ## DAO ERC20 Token:
 LA PALMA DAO TOKEN (LPD) - 
 0x3924da4fb1070612433f89b459b60e6f49b6bea6
+DO NOT send funds to this contract
+This address is also used to search for the token in liquidity pools and acquire the tokens in these polls.
 
 ## Web Short url:
 https://bit.ly/lapalmadao
