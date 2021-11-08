@@ -4,4 +4,4 @@ La Palma DAO es el primer sistema de ayudas mediante DAO (Organización Autónom
 ### ¡¡LOS AFECTADOS por el volcán Cumbre Vieja de La Palma TE NECESITAN, AYÚDALES!!
 
 La Palma DAO is the first aid system through DAO (Decentralized Autonomous Organization) created to help those affected by a natural disaster
-### THOSE AFFECTED by the Cumbre Vieja volcano in La Palma NEED YOU, HELP THEM !!
+### AFFECTED by the Cumbre Vieja volcano in La Palma NEED YOU, HELP THEM !!
