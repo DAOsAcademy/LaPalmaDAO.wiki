@@ -14,7 +14,7 @@ lapalmadao
 LA PALMA DAO TOKEN (LPD) - 
 0x3924da4fb1070612433f89b459b60e6f49b6bea6
 NO enviar fondos a este contrato
-Esta dirección también sirve para buscar el token en pools de liquidez y adquirir los tokens en estos polls
+Esta dirección también sirve para buscar el token en pools de liquidez y adquirir los tokens en estos pools
 
 ## Web url corta:
 https://bit.ly/lapalmadao
