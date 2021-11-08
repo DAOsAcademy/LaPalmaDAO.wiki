@@ -5,3 +5,4 @@ La Palma DAO was born at the initiative of a group of students from a Blockchain
 * Ruth
 * María Reyes
 * Susana
+* María Ángeles
