@@ -1,6 +1,6 @@
 ## Telegram
 
-### Mensaje 1 - Grupos Polygon
+### Grupos Polygon
 
 #### Español
 
