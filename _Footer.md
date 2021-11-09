@@ -16,5 +16,7 @@ LA PALMA DAO TOKEN (LPD) 0x3924da4fb1070612433f89b459b60e6f49b6bea6
 Web url corta / Short url Web:
 https://bit.ly/lapalmadao
 
+Wiki: https://github.com/DAOsAcademy/LaPalmaDAO/wiki
+
 Telegram
 https://t.me/lapalmadao
